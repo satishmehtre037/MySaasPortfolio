@@ -1,0 +1,25 @@
+﻿On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   app/actions/invoices.ts
+	modified:   app/actions/payments.ts
+	modified:   app/api/webhook/razorpay/route.ts
+	new file:   check_after_commit.txt
+	new file:   debug_git_branch.txt
+	new file:   debug_git_log.txt
+	new file:   debug_git_status.txt
+	deleted:    deploy_test.txt
+	new file:   final_git_check.txt
+	renamed:    git_add_log.txt -> git_add_check.txt
+	deleted:    git_branches.txt
+	deleted:    git_remote.txt
+	deleted:    git_status.txt
+	deleted:    git_status_check.txt
+	deleted:    test_out.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	git_status_after_add.txt
+

@@ -1,0 +1,14 @@
+﻿[main ff3a354] Fix build errors and imports
+ 15 files changed, 56 insertions(+), 82 deletions(-)
+ create mode 100644 check_after_commit.txt
+ create mode 100644 debug_git_branch.txt
+ create mode 100644 debug_git_log.txt
+ create mode 100644 debug_git_status.txt
+ delete mode 100644 deploy_test.txt
+ create mode 100644 final_git_check.txt
+ rename git_add_log.txt => git_add_check.txt (100%)
+ delete mode 100644 git_branches.txt
+ delete mode 100644 git_remote.txt
+ delete mode 100644 git_status.txt
+ delete mode 100644 git_status_check.txt
+ delete mode 100644 test_out.txt
