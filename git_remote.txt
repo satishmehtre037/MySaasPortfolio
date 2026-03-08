@@ -1,2 +1,0 @@
-﻿origin	https://github.com/satishmehtre037/MySaasPortfolio (fetch)
-origin	https://github.com/satishmehtre037/MySaasPortfolio (push)

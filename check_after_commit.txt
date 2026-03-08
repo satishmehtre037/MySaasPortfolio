@@ -1,0 +1,25 @@
+﻿On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   app/actions/invoices.ts
+	modified:   app/actions/payments.ts
+	modified:   app/api/webhook/razorpay/route.ts
+	deleted:    deploy_test.txt
+	deleted:    git_add_log.txt
+	deleted:    git_branches.txt
+	deleted:    git_remote.txt
+	deleted:    git_status.txt
+	deleted:    git_status_check.txt
+	deleted:    test_out.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	debug_git_branch.txt
+	debug_git_log.txt
+	debug_git_status.txt
+	final_git_check.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")

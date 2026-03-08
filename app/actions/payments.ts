@@ -36,8 +36,6 @@ export async function createPayment(paymentData: any) {
     throw new Error(error.message);
   }
 
-  console.log("Payment created for invoice:", paymentData.invoice_id, "amount:", paymentData.amount);
-
   // Check if invoice is fully paid
   const { data: invoice } = await supabase
     .from("invoices")
@@ -45,18 +43,9 @@ export async function createPayment(paymentData: any) {
     .eq("id", paymentData.invoice_id)
     .single();
 
-  console.log("Checking payment eligibility:", { 
-    paymentAmount: paymentData.amount, 
-    invoiceTotal: invoice?.total_amount,
-    isEligible: invoice && Number(paymentData.amount) >= Number(invoice.total_amount)
-  });
-
-  if (invoice && Number(paymentData.amount) >= Number(invoice.total_amount)) {
+  if (invoice && paymentData.amount >= invoice.total_amount) {
     // This will trigger the status update and the automated email
-    console.log("Triggering status update to PAID for", paymentData.invoice_id);
     await updateInvoiceStatus(paymentData.invoice_id, "paid");
-  } else {
-    console.log("Invoice NOT fully paid or not found.");
   }
 
   revalidatePath("/payments");

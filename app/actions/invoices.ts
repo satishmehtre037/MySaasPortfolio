@@ -39,7 +39,6 @@ export async function createInvoice(invoiceData: Partial<Invoice>) {
     throw new Error(error.message);
   }
 
-  console.log("Invoice created successfully:", data.id);
   revalidatePath("/invoices");
   revalidatePath("/dashboard");
   return data;
@@ -104,19 +103,15 @@ export async function shareInvoice(invoiceId: string) {
 }
 
 export async function updateInvoiceStatus(id: string, status: string) {
-  console.log(`Attempting to update invoice ${id} to status ${status}...`);
-  const { data, error, count } = await supabase
+  const { error } = await supabase
     .from("invoices")
     .update({ status })
-    .eq("id", id)
-    .select();
+    .eq("id", id);
 
   if (error) {
     console.error("Error updating invoice status:", error);
     throw new Error(error.message);
   }
-
-  console.log(`Update result for ${id}:`, data?.[0]?.status, "Rows affected:", data?.length);
 
   // If status is "paid", automatically send confirmation email
   if (status === "paid") {
